@@ -10,7 +10,7 @@
 <body>
 <nav><a href="/en/">CircadiaX</a><a href="/terms/en/">Terms</a><a href="/privacy/">Español</a></nav>
 <h1>CircadiaX Privacy Policy</h1>
-<p class="meta">Version 1.0 · Effective 31 December 2026 · Applies to the private beta. The Spanish version is the reference text.</p>
+<p class="meta">Version 1.1 · Effective 1 January 2027 · Applies to the private beta. The Spanish version is the reference text.</p>
 
 <h2>1. Controller</h2>
 <p>Pablo Rodríguez, founder and lead developer of CircadiaX, acting as a natural person.<br>
@@ -69,7 +69,8 @@ CircadiaX has not appointed a data protection officer.</p>
 <tr><th>Source</th><th>Status</th></tr>
 <tr><td>Apple Health (iPhone) and Health Connect (Android)</td><td>Available in the beta. The app reads, on your phone, the data types you authorise; nothing is sent to Apple or Google.</td></tr>
 <tr><td>Google Health</td><td>In preparation, with access limited to test users until Google completes its verification.</td></tr>
-<tr><td>Garmin, COROS, WHOOP and Oura</td><td>Pending each provider's authorisation. They will not be enabled until it is granted.</td></tr>
+<tr><td>Garmin</td><td>Authorised by Garmin. The connection will be enabled once testing is complete. See <a href="#garmin">section 13</a>.</td></tr>
+<tr><td>COROS, WHOOP and Oura</td><td>Pending each provider's authorisation. They will not be enabled until it is granted.</td></tr>
 </table>
 <p>When you connect one of these services, your relationship with it is also governed by its own privacy policy.</p>
 <h3>6.3 Disabled</h3>
@@ -111,7 +112,26 @@ CircadiaX has not appointed a data protection officer.</p>
 <li>is not read by any person, except with your express consent, for security reasons or where legally required.</li>
 </ul>
 
-<h2>13. Changes</h2>
+<h2 id="garmin">13. Data obtained from Garmin</h2>
+<p>If you connect your Garmin Connect account, we receive from Garmin only the data CircadiaX uses and that you authorise on Garmin's consent screen:</p>
+<ul>
+<li>daily activity: steps, distance, active minutes, resting heart rate and the stress level calculated by Garmin;</li>
+<li>sleep: times, duration, stages, Garmin's sleep score and, if your watch measures them, blood oxygen and respiration during sleep;</li>
+<li>overnight heart rate variability (RMSSD) and, if your watch measures it, skin temperature variation;</li>
+<li>the workouts you record (type, time, duration, distance and heart rate) and the weight you log in Garmin.</li>
+</ul>
+<p>We do not store the GPS position of your workouts. We never receive your Garmin password. Garmin is an independent controller: its use of your data is governed by the <a href="https://www.garmin.com/privacy/connect">Garmin Connect privacy policy</a>.</p>
+<ul>
+<li><strong>Your consent.</strong> Before sending you to Garmin, the app asks for CircadiaX's own explicit and specific consent to process your Garmin data, and records when you gave it and which text you accepted. It is separate from the authorisation you grant on Garmin (Art. 9(2)(a) GDPR).</li>
+<li><strong>Purpose.</strong> To show you your information and to let Intelligence, Performance and Biohuella compare it with what you planned (intention), what you did (execution), how you felt (perception), other measurements and your circadian context. These analyses apply deterministic rules on your phone or on our server. The meaning of each value is preserved, and values calculated by Garmin, such as sleep score or stress, are shown as such and attributed to Garmin.</li>
+<li><strong>Generative artificial intelligence.</strong> Your Garmin data and anything calculated from it (summaries, plans, recommendations, contexts, histories or conversation logs) <strong>is not sent to any generative artificial intelligence service</strong> and is not used to train, evaluate or improve AI models. If the iCoach assistant with an external provider were enabled, it would receive no Garmin data or anything derived from it.</li>
+<li><strong>Who processes it.</strong> It is hosted with the rest of your data on the infrastructure of Supabase and the sub-processors it lists (sections 6.1 and 7). No other third party receives it, except where required by law. It is not sold, shared or used for advertising.</li>
+<li><strong>Disconnecting Garmin.</strong> When you disconnect, we revoke access with Garmin, delete the credential and stop receiving data. The app asks whether you want to keep the data already received in your account or delete it. The same applies if you withdraw access from Garmin Connect.</li>
+<li><strong>Withdrawing consent.</strong> If you withdraw your consent for Garmin data (in Profile → Privacy or by writing to <a href="mailto:privacy@circadiax.app">privacy@circadiax.app</a>), in addition to disconnecting Garmin we delete, within 30 days at most, the data received from Garmin and the values calculated from it, or recalculate them without it. Backups are deleted when they expire (section 8). If you delete your account, it is deleted with it.</li>
+<li><strong>Your rights.</strong> You can access, correct, delete or export your Garmin data as described in section 9.</li>
+</ul>
+
+<h2>14. Changes</h2>
 <p>If we change this policy we will tell you in the app and, if the change affects a consent, we will ask for it again.</p>
 
 <footer>© 2026 CircadiaX · <a href="/terms/en/">Terms of use</a> · <a href="/privacy/">Versión en español</a></footer>
